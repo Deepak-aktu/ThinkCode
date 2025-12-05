@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%); /* Adjust based on duplicated items */
+  }
+}
+/* index.css or App.css */
+
+/* Custom Fade-In Up */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Custom Fade-In */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Apply animations with Tailwind's @layer utilities */
+@layer utilities {
+  .animate-fadeInUp {
+    animation: fadeInUp 1s ease-out forwards;
+  }
+  .animate-fadeIn {
+    animation: fadeIn 1s ease-out forwards;
+  }
+  /* Delay for sequential animations */
+  .animation-delay-200 { animation-delay: 200ms; }
+  .animation-delay-400 { animation-delay: 400ms; }
+  .animation-delay-600 { animation-delay: 600ms; }
+  /* ... add more as needed */
+}
+
+
