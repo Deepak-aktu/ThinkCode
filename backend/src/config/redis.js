@@ -4,8 +4,8 @@ const redisClient = createClient({
     username: 'default',
     password: process.env.REDIS_PASS,
     socket: {
-        host: 'redis-18577.c277.us-east-1-3.ec2.redns.redis-cloud.com',
-        port: 18577,
+       host: 'redis-17715.c275.us-east-1-4.ec2.cloud.redislabs.com',
+        port: 17715
     },
     // Optional: auto-reconnect strategy
     reconnectStrategy: retries => {
