@@ -1,0 +1,5 @@
+# Local environment secrets
+backend/.env
+frontend/.env.local
+frontend/.env.production.local
+.env
